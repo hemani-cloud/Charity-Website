@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>HopeHands Navbar</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.navbar-container {
+  max-width:100%;
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo a{
+  text-decoration: none;
+}
+.logo-icon {
+  font-size: 2rem;
+  margin-right: 8px;
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Right nav */
+.nav-items {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 2rem;
+  color: #000;
+  font-weight: 400;
+}
+#active {
+    text-decoration: underline;
+}
+/* Blue button */
+.nav-button {
+  text-decoration: none;
+  background-color: #1f3c88;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.contact-section {
+  width: 98%;
+  max-width: 100%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* TITLE */
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* CONTACT BOXES */
+.contact-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.contact-box {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 5px solid #e5e7eb;
+  font-size: 1.5rem;
+  background: #ffffff;
+}
+
+/* MAP */
+.map-wrapper {
+  width: 100%;
+  height: 460px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* SUPPORT SECTION */
+.support-section {
+  text-align: left;
+}
+
+.support-section h3 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.support-section p {
+  font-size: 1.8rem;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* TAGS */
+.support-tags {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 20px;
+  border-radius: 6px;
+  font-size: 1.8rem;
+  font-weight: 500;
+  border: 5px solid;
+}
+
+/* TAG COLORS */
+.green {
+  color: #16a34a;
+  border-color: #16a34a;
+}
+
+.blue {
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+.red {
+  color: #dc2626;
+  border-color: #dc2626;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .support-section {
+    text-align: center;
+  }
+
+  .support-tags {
+    justify-content: center;
+  }
+}
+.footer {
+  background: rgb(204, 204, 234);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 350px; /* adds equal spacing between links */
+}
+
+.footer-links a {
+  color: #595555;
+  font-size: 1.8rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-social {
+  margin-bottom: 20px;
+}
+
+.footer-social a {
+  color: #595555;
+  margin: 0 10px;
+  font-size: 1.8rem;
+  transition: color 0.3s ease;
+}
+
+.footer-copy {
+  font-size: 1.8rem;
+  margin-top: 20px;
+  color: #595555;
+}
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-container">
+
+    <!-- Left logo -->
+    <div class="logo">
+      <span class="logo-icon">🎗️</span>
+      <a href="Home.html"><span class="logo-text">HopeHands Foundation</span></a>
+    </div>
+
+    <!-- Right navigation -->
+    <div class="nav-items">
+      <a href="Home.html" class="nav-link">Home</a>
+      <a href="About Us.html" class="nav-link">About Us</a>
+      <a href="Causes.html" class="nav-link">Causes</a>
+      <a href="Donate.html" class="nav-link">Donate</a>
+      <a href="Contact.html" class="nav-link" id="active">Contact</a>
+      <a href="Donate.html" class="nav-button">Donate Now</a>
+    </div>
+
+  </div>
+</nav>
+<section class="contact-section">
+
+  <!-- TITLE -->
+  <h2 class="contact-title">Get in Touch With Us</h2>
+
+  <!-- CONTACT BOXES -->
+  <div class="contact-boxes">
+    <div class="contact-box">support@hopehands.org</div>
+    <div class="contact-box">+91 98765 43210</div>
+    <div class="contact-box">Chennai, India</div>
+  </div>
+
+  <!-- MAP -->
+  <div class="map-wrapper">
+    <iframe
+      src="https://www.google.com/maps?q=Chennai&output=embed"
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <!-- SUPPORT & TRUST -->
+  <div class="support-section">
+    <h3>Support & Trust</h3>
+    <p>
+      We believe in transparency, trust, and people-powered change.
+      Every volunteer helps us move closer to a better future.
+    </p>
+
+    <div class="support-tags">
+      <span class="tag green"><i class="fas fa-shield-alt"></i>Trusted by Volunteers</span>
+      <span class="tag blue"><i class="fas fa-user"></i>Community Support</span>
+      <span class="tag red"> <i class="fas fa-heart"></i>Making a Difference</span>
+    </div>
+  </div>
+
+</section>
+
+
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">About Us</a>
+    <a href="#">Our Programs</a>
+    <a href="#">Volunteer</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <p class="footer-copy">© 2024 HopeHands Foundation. All rights reserved.</p>
+</footer>
+</body>
+</html>

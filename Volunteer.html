@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>HopeHands Navbar</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.navbar-container {
+  max-width:100%;
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo a{
+  text-decoration: none;
+}
+
+.logo-icon {
+  font-size: 2rem;
+  margin-right: 8px;
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Right nav */
+.nav-items {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 2rem;
+  color: #000;
+  font-weight: 400;
+}
+#active {
+    text-decoration: underline;
+}
+/* Blue button */
+.nav-button {
+  text-decoration: none;
+  background-color: #1f3c88;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background: url("Images/Depth\ 4\,\ Frame\ 0.jpg") center / cover no-repeat;
+  position: relative;
+}
+
+.hero-overlay {
+  width: 100%;
+   min-height: 100vh;
+  /* CENTER CONTENT */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 2000px;
+  color: #ffffff;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 5rem;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.8rem;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  color: #f1f1f1;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-secondary {
+ background-color: #1f3c88;
+  color: #ffffff;
+  padding: 14px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.volunteerprogram{
+    font-size: 2.5rem;
+    padding: 10px;
+    margin-top: 20px;
+}
+.volunteerprogram1{
+    font-size: 1.8rem;
+    padding: 10px;
+}
+.volunteer-section {
+  width: 90%;
+  max-width: 100%;
+  margin: 40px auto;
+}
+
+/* IMAGE */
+.image-wrapper img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+/* TITLES */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 30px 0 20px;
+}
+
+/* HELP CARDS */
+.help-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-bottom: 50px;
+}
+
+.help-card {
+  width: 300px;
+  padding: 16px;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 5px solid #e5e7eb;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+/* CARD COLORS */
+.education { border-color: #3b82f6; color: #3b82f6; }
+.medical   { border-color: #10b981; color: #10b981; }
+.food      { border-color: #f59e0b; color: #f59e0b; }
+.event     { border-color: #a855f7; color: #a855f7; }
+.online    { border-color: #0ea5e9; color: #0ea5e9; }
+
+/* FORM */
+.volunteer-form {
+  max-width: 1500px;
+}
+
+.volunteer-form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: none;
+  color: #27417a;
+  background: #f3f4f6;
+  font-size: 1.5rem;
+}
+/* JOIN BUTTON */
+.join-btn {
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: #1e3a8a;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* PARAGRAPH UNDER BUTTON */
+.join-text {
+  margin-top: 12px;
+ 
+  font-size: 1.5rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .help-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .help-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footer {
+  background: rgb(204, 204, 234);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 350px; /* adds equal spacing between links */
+}
+
+.footer-links a {
+  color: #595555;
+  font-size: 1.8rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-social {
+  margin-bottom: 20px;
+}
+
+.footer-social a {
+  color: #595555;
+  margin: 0 10px;
+  font-size: 1.8rem;
+  transition: color 0.3s ease;
+}
+
+.footer-copy {
+  font-size: 1.8rem;
+  margin-top: 20px;
+  color: #595555;
+}
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-container">
+
+    <!-- Left logo -->
+    <div class="logo">
+      <span class="logo-icon">🎗️</span>
+      <a href="Home.html"><span class="logo-text">HopeHands Foundation</span></a>
+    </div>
+
+    <!-- Right navigation -->
+    <div class="nav-items">
+      <a href="Home.html" class="nav-link">Home</a>
+      <a href="About Us.html" class="nav-link">About Us</a>
+      <a href="Causes.html" class="nav-link">Causes</a>
+      <a href="Donate.html" class="nav-link">Donate</a>
+      <a href="Contact.html" class="nav-link">Contact</a>
+      <a href="Donate.html" class="nav-button">Donate Now</a>
+    </div>
+
+  </div>
+</nav>
+<section class="hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+
+      <h1>Be the change.Become a Volunteer</h1>
+
+      <p>
+       Your time,skills, and compassion can bring real change to lives that need support.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="Volunteer.html" class="btn-secondary">Join as a Volunteer</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<h1 class="volunteerprogram">Volunteer Program Introduction</h1>
+<p class="volunteerprogram1">At HopeHands Foundation, volunteers are the heart of everything we do.Whether you have time,skills, or simply a kind heart, your contribution can 
+   help us reach more lives and create lasting impact. 
+</p>
+
+<section class="volunteer-section">
+
+  <!-- IMAGE AREA (TOP) -->
+  <div class="image-wrapper">
+    <img src="Images/Depth 5, Frame 2.jpg" alt="Volunteer Image">
+  </div>
+
+  <!-- WAYS YOU CAN HELP -->
+  <h2 class="section-title">Ways You Can Help</h2>
+
+  <div class="help-cards">
+    <div class="help-card education">Education Support</div>
+    <div class="help-card medical">Medical Assistance</div>
+    <div class="help-card food">Food Distribution</div>
+    <div class="help-card event">Event Coordination</div>
+    <div class="help-card online">Online / Remote Volunteering</div>
+  </div>
+
+  <!-- JOIN COMMUNITY -->
+  <h2 class="section-title">Join Our Volunteer Community</h2>
+
+  <form class="volunteer-form">
+    <input type="text" placeholder="GAYATHIRI S">
+    <input type="email" placeholder="gayu913@gmail.com">
+    <input type="text" placeholder="Phone Number">
+    <input type="text" placeholder="Area of Interest">
+    <input type="text" placeholder="Weekends">
+  </form>
+
+   <button class="join-btn" id="joinBtn">
+    Join as a Volunteer
+  </button>
+
+  <!-- PARAGRAPH -->
+  <p class="join-text">
+    By joining as a volunteer, you become part of a passionate team working
+    together to make a positive impact in our community.
+  </p>
+</section>
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">About Us</a>
+    <a href="#">Our Programs</a>
+    <a href="#">Volunteer</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <p class="footer-copy">© 2024 HopeHands Foundation. All rights reserved.</p>
+</footer>
+<script>
+  const btn = document.getElementById("joinBtn");
+  btn.addEventListener("click", function () {
+    btn.textContent = "You’re Added to Our Team";
+  });
+</script>
+</body>
+</html>

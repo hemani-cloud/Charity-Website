@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>HopeHands Navbar</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.navbar-container {
+  max-width:100%;
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo a{
+  text-decoration: none;
+}
+.logo-icon {
+  font-size: 2rem;
+  margin-right: 8px;
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Right nav */
+.nav-items {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 2rem;
+  color: #000;
+  font-weight: 400;
+}
+#active {
+    text-decoration: underline;
+}
+/* Blue button */
+.nav-button {
+  text-decoration: none;
+  background-color: #1f3c88;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+
+.donation-section {
+  padding: 60px 0;
+}
+
+.donation-container {
+  width: 90%;
+  max-width: 100%;
+  margin: auto;
+}
+.donation-container h1{
+  font-size: 3rem;
+}
+.donation-text {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.donation-form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 1.8rem;
+  outline: none;
+}
+
+.donation-form input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+.amount-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.amount-buttons button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.amount-buttons button:hover {
+  border-color: #2563eb;
+  color: white;
+  background-color: #2563eb;
+}
+
+.cause-select {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 1.5rem;
+  outline: none;
+}
+.amount{
+  font-size: 3rem;
+}
+/* RIGHT SIDE */
+.donate-right {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+}
+.donatepara{
+  font-size: 1.8rem;
+  color: grey;
+}
+.donate-btn {
+  background: #1e3a8a;
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(30, 58, 138, 0.25);
+  transition: background 0.3s ease;
+}
+
+.donate-btn:hover {
+  background: #1e40af;
+}
+
+.footer {
+  background: rgb(204, 204, 234);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 350px; /* adds equal spacing between links */
+}
+
+.footer-links a {
+  color: #595555;
+  font-size: 1.8rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-social {
+  margin-bottom: 20px;
+}
+
+.footer-social a {
+  color: #595555;
+  margin: 0 10px;
+  font-size: 1.8rem;
+  transition: color 0.3s ease;
+}
+
+.footer-copy {
+  font-size: 1.8rem;
+  margin-top: 20px;
+  color: #595555;
+}
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-container">
+
+    <!-- Left logo -->
+    <div class="logo">
+      <span class="logo-icon">🎗️</span>
+      <a href="Home.html"><span class="logo-text">HopeHands Foundation</span></a>
+    </div>
+
+    <!-- Right navigation -->
+    <div class="nav-items">
+      <a href="Home.html" class="nav-link">Home</a>
+      <a href="About Us.html" class="nav-link">About Us</a>
+      <a href="Causes.html" class="nav-link">Causes</a>
+      <a href="Donate.html" class="nav-link" id="active">Donate</a>
+      <a href="Contact.html" class="nav-link">Contact</a>
+      <a href="Donate.html" class="nav-button">Donate Now</a>
+    </div>
+
+  </div>
+</nav>
+
+<section class="donation-section">
+  <div class="donation-container">
+    <h1>Make a Difference Today</h1>
+    <p class="donation-text">
+      Your generous donation will help us continue our mission to support communities in need.Choose an amount below or enter a custom amount to make a secure donation.  
+    </p>
+
+    <h3>Donor Information</h3>
+
+    <form class="donation-form">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Address" required>
+    </form>
+      <h1 class="amount">Select Donation Amount</h1>
+      <div class="amount-buttons">
+        <button>₹500</button>
+        <button>₹1000</button>
+        <button>₹2000</button>
+        <button>Custom</button>
+      </div>
+
+      <select class="cause-select">
+        <option>Select a Cause</option>
+        <option>Education</option>
+        <option>Healthcare</option>
+        <option>Food Relief</option>
+      </select>
+
+      <div class="donate-right">
+          <a href="Stitch Design.html"><button class="donate-btn">Donate Securely</button></a>
+      </div>
+       <p class="donatepara">Your donation is safe with us.We use secure payment processing.</p>
+
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">About Us</a>
+    <a href="#">Our Programs</a>
+    <a href="#">Volunteer</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <p class="footer-copy">© 2024 HopeHands Foundation. All rights reserved.</p>
+</footer>
+</body>
+</html>

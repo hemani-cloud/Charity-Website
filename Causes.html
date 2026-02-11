@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>HopeHands Navbar</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.navbar-container {
+  max-width:100%;
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  font-size: 2rem;
+  margin-right: 8px;
+}
+.logo a{
+  text-decoration: none;
+}
+.logo-text {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Right nav */
+.nav-items {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 2rem;
+  color: #000;
+  font-weight: 400;
+}
+#active {
+    text-decoration: underline;
+}
+/* Blue button */
+.nav-button {
+  text-decoration: none;
+  background-color: #1f3c88;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.causes-section {
+  padding: 70px 0;
+}
+
+.container {
+  max-width: 100%;
+  margin: auto;
+}
+
+/* Section Header */
+.section-header {
+  max-width: 100%;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  font-size: 1.8rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Cause Card */
+.cause-card {
+  display: flex;
+  gap: 40px;
+    box-shadow: 0 4px 8px grey;
+  align-items: center;
+}
+
+.cause-image {
+  flex: 1;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.cause-image img {
+  width: 50%;
+  
+  display: block;
+  margin: auto;
+}
+
+.cause-content {
+  flex: 1;
+}
+
+.cause-content h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.cause-content p {
+  font-size: 1.5rem;
+  color: #4b5563;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+.donate-btn {
+  background: #007BFF; /* blue button */
+  color: #fff;
+  border: none;
+  font-size: 1.5rem;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cause-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.footer {
+  background: rgb(204, 204, 234);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 350px; /* adds equal spacing between links */
+}
+
+.footer-links a {
+  color: #595555;
+  font-size: 1.8rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-social {
+  margin-bottom: 20px;
+}
+
+.footer-social a {
+  color: #595555;
+  margin: 0 10px;
+  font-size: 1.8rem;
+  transition: color 0.3s ease;
+}
+
+.footer-copy {
+  font-size: 1.8rem;
+  margin-top: 20px;
+  color: #595555;
+}
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-container">
+
+    <!-- Left logo -->
+    <div class="logo">
+      <span class="logo-icon">🎗️</span>
+      <a href="Home.html"><span class="logo-text">HopeHands Foundation</span></a>
+    </div>
+
+    <!-- Right navigation -->
+    <div class="nav-items">
+      <a href="Home.html" class="nav-link">Home</a>
+      <a href="About Us.html" class="nav-link">About Us</a>
+      <a href="Causes.html" class="nav-link" id="active">Causes</a>
+      <a href="Donate.html" class="nav-link">Donate</a>
+      <a href="Contact.html" class="nav-link">Contact</a>
+      <a href="Donate.html" class="nav-button">Donate Now</a>
+    </div>
+
+  </div>
+</nav>
+<section class="causes-section">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-header">
+      <h2>Our Causes</h2>
+      <p>
+        Explore the various initiatives and projects we supporting.Your contribution can make a significant difference in the lives of those in need.
+      </p>
+    </div>
+
+    <div class="cause-card">
+      <div class="cause-image">
+        <img src="Images/Depth 6, Frame 7.jpg" alt="Education for All">
+      </div>
+
+      <div class="cause-content">
+        <h3>HealthCare for Children</h3>
+        <p>
+          Mnay children lack access to basic healthcare,leading to preventable diseases and suffering.We 
+          aim to bridge this gap by providing comprehensive medical support.
+          Your donation will help provide essential medical care,including surgeries,treatments, and rehabilitation, to 
+          children suffering from critical illnesses.
+        </p>
+        <a href="Donate.html"><button class="donate-btn">Donate for this cause</button></a>
+
+      </div>
+    </div>
+    <!-- Cause Card -->
+    <div class="cause-card">
+      <div class="cause-image">
+        <img src="Images/Depth 6, Frame 8.jpg" alt="Education for All">
+      </div>
+
+      <div class="cause-content">
+        <h3>Education for All</h3>
+        <p>
+          Education is a fundamental right, yet many children are deprived of
+          it due to poverty. We strive to provide quality education and
+          resources to these children.Your support will fund educational programs, school supplies,
+          and mentorship opportunities for underprivileged children.
+        </p>
+        <button class="donate-btn">Donate for this cause</button>
+
+      </div>
+    </div>
+
+    <div class="cause-card">
+      <div class="cause-image">
+        <img src="Images/Depth 6, Frame 9.jpg" alt="Education for All">
+      </div>
+
+      <div class="cause-content">
+        <h3>Poverty Relief</h3>
+        <p>
+          Poverty affects milions,leading to hunger, homelessness, and
+          lack of basic necessities.We work to alleviate poverty by providing essential resources and support.
+          Your contribution will help us provide nutritious meals,clean water, and safe shelter to families
+          stuggling with poverty, ensuring their basic needs are met.  
+        </p>
+        <button class="donate-btn">Donate for this cause</button>
+
+      </div>
+    </div>
+
+    <div class="cause-card">
+      <div class="cause-image">
+        <img src="Images/Depth 6, Frame 10.jpg" alt="Education for All">
+      </div>
+
+      <div class="cause-content">
+        <h3>Environmental Sustainability</h3>
+        <p>
+          Protecting our planet is crucial for future generations. We focus on environmental conservation and sustainability to
+          ensure a healthy world for all. Your donation will support our efforts to protect the environment,
+          promote sustainale practices, and raise awarness about climate change.  
+        </p>
+        <button class="donate-btn">Donate for this cause</button>
+
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">About Us</a>
+    <a href="#">Our Programs</a>
+    <a href="#">Volunteer</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <p class="footer-copy">© 2024 HopeHands Foundation. All rights reserved.</p>
+</footer>
+</body>
+</html>
